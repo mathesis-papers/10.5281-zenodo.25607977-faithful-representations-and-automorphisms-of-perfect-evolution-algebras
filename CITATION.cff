@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-24"
+version: "4"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-q38-representation-automorphism?version=4"
+license: "CC-BY-4.0"

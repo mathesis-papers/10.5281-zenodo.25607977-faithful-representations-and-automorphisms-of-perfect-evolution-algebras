@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 68760,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "998333714b96f9cff190b504b28fd3de8dc0a0b65e407158d424c318e6bd8c29",
+      "sha256": "998333714b96f9cff190b504b28fd3de8dc0a0b65e407158d424c318e6bd8c29"
+    },
+    "source": {
+      "bytes": 6609,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "8c9603ab8915de30ea76ccd028b72658bef3d17c2d9ae2720fde4ef09c153b2a",
+      "sha256": "8c9603ab8915de30ea76ccd028b72658bef3d17c2d9ae2720fde4ef09c153b2a"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending the two-dimensional results of Cardoso Gonçalves et al. (2018, [1, §§5.1, 6.1]), we answer the second sentence of Kaygorodov, Martín González and Viruel's Question 38 (arXiv:2610.22248v1, §2.2.5, p. 25) negatively by pairing a character with its involute. For a fixed four-term product we characterize faithful representations of finite-dimensional perfect evolution algebras by testing components of size at most two over an algebraic closure. Whenever such a representation exists, a finite-dimensional target suffices. Over every field and in every finite dimension at least three, a connected example has nontrivial automorphisms and no faithful representation. Conversely, over the rationals a faithful representation can coexist with a trivial automorphism group.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 4,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "2515b7b3f46e7b116c7f02d7a67d2791931e3930",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/2515b7b3f46e7b116c7f02d7a67d2791931e3930/D5/S3/QuadraticForms/EvolutionAlgebras/RepresentationAutomorphismRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 68760,
+      "sha256": "998333714b96f9cff190b504b28fd3de8dc0a0b65e407158d424c318e6bd8c29",
+      "url": "/api/v1/collected-papers/kmv-q38-representation-automorphism/files/pdf?version=4"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T17:17:39.809766945Z",
+    "record": "kmv-q38-representation-automorphism",
+    "repository_name": "10.5281-zenodo.25607977-faithful-representations-and-automorphisms-of-perfect-evolution-algebras",
+    "source": {
+      "bytes": 6609,
+      "sha256": "8c9603ab8915de30ea76ccd028b72658bef3d17c2d9ae2720fde4ef09c153b2a",
+      "url": "/api/v1/collected-papers/kmv-q38-representation-automorphism/files/source?version=4"
+    },
+    "title": "Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T17:17:39.809766945Z",
+        "revision": "4",
+        "version": 4,
+        "version_label": null
+      }
+    ],
+    "work": "kmv-q38-representation-automorphism"
+  }
+}

@@ -1,0 +1,273 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Evolution algebras; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Faithful representations and automorphisms of\\
+perfect evolution algebras: extending\\
+Cardoso Gonçalves et al. to answer the second part of\\
+Kaygorodov, Martín González and Viruel's Question~38}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending the two-dimensional results of Cardoso Gonçalves et al.\
+(2018, \cite[\S\S5.1, 6.1]{old}), we answer the second sentence of
+Kaygorodov, Martín González and Viruel's Question~38
+(arXiv:2610.22248v1, \S2.2.5, p.~25) negatively by pairing a character
+with its involute.
+For a fixed four-term product we characterize faithful representations
+of finite-dimensional perfect evolution algebras by testing components
+of size at most two over an algebraic closure.
+Whenever such a representation exists, a finite-dimensional target suffices.
+Over every field and in every finite dimension at least three, a connected
+example has nontrivial automorphisms and no faithful representation.
+Conversely, over the rationals a faithful representation can coexist with
+a trivial automorphism group.
+\end{abstract}
+
+\section{Representations and small quotients}
+
+Let $A$ be a perfect evolution algebra of arbitrary dimension over a field
+$K$. Kaygorodov, Martín González and Viruel pose the following question
+in the second sentence of Question~38 \cite[\S2.2.5, p.~25]{kmv}.
+\begin{quote}
+Is $\operatorname{Aut}(A)=1$ equivalent to the non-existence of faithful
+associative commutative representations?
+\end{quote}
+Here $\operatorname{Aut}(A)=\mathbf{Aut}(A)(K)$ denotes the group of
+ground-field automorphisms \cite[p.~3]{kmv}. The answer is no in both directions.
+Cardoso Gonçalves et al.\
+\cite[pp.~15--16, 24]{old} give the ingredients for a rational example
+with trivial group and a faithful representation. Conversely, even over
+an algebraically closed field, a nontrivial group need not imply the
+existence of a faithful representation. The first part of Question~38 is treated separately.
+
+An evolution algebra $A$ has a natural basis
+$e_1,\ldots,e_n$ with $e_i e_j=0$ for $i\ne j$. We assume finite dimension
+and perfection, so the products span $A$, or equivalently the $e_i^2$
+form a basis. As in \cite[Definition~2.2]{el}, draw $i\to j$ when
+the coefficient of $e_j$ in $e_i^2$ is nonzero. Components refer to the underlying undirected graph.
+Their spans are ideals and give a direct sum decomposition.
+
+Fix $\lambda_0,\ldots,\lambda_3\in K$. In a commutative associative
+$K$-algebra $B$, possibly without unit, let $*$ be a multiplicative
+$K$-linear involution. Following the commutative variant
+\cite[Definition~3.1 and \S4]{cc} of the representation theory of
+Kornev and Shestakov \cite{ks}, put
+\[
+ p(u,v)=\lambda_0uv+\lambda_1uv^*+\lambda_2u^*v+\lambda_3u^*v^* .
+\]
+A representation is a linear map $\rho:A\to B$ with
+$\rho(xy)=p(\rho(x),\rho(y))$ for all ordered pairs. It is faithful
+if injective. See also \cite[Remark~6.2 and Definition~6.5]{old} in
+characteristic different from $2$ and $3$. For any extension field $L/K$, write $P_L$ for $L^2$
+with product $p$ formed using coordinatewise multiplication and the
+coordinate swap as $*$. The swap is an automorphism of this product.
+
+\begin{theorem}\label{criterion}
+Let $A$ be a finite-dimensional perfect evolution algebra over a field
+$K$ with algebraic closure $F$. Fix a natural basis and a four-term
+product $p$ over $K$. Let $P_F$ be $F^2$ with product $p$ formed from
+coordinatewise multiplication and the coordinate swap. Then $A$ admits
+a faithful $p$-representation if and only if the following conditions hold
+for the undirected components of the natural basis graph.
+\begin{enumerate}
+\item Each component has at most two vertices.
+\item The span of each two-vertex component becomes isomorphic to $P_F$
+as an $F$-algebra after extension of scalars to $F$.
+\item If a singleton occurs, $P_F$ has a nonzero idempotent.
+\end{enumerate}
+When these conditions hold, one can take a product of copies of $L^2$,
+one per component, with coordinate swaps, for a single finite extension
+$L/K$ inside $F$.
+\end{theorem}
+
+\begin{proof}
+Every ideal $I$ is spanned by a subset of the natural basis
+\cite[Proposition~4.2, p.~12]{basic}. We recall the argument. Let
+$S$ be the union of the supports of its elements. Multiplication by
+$e_i$ shows that $e_i^2\in I$ for $i\in S$. These $|S|$ independent
+vectors lie in $I\subseteq\langle e_i:i\in S\rangle$, proving equality
+and $I^2=I$. The same argument holds after any field extension.
+
+Suppose $\rho$ is faithful. Adjoin a unit to $B$ if necessary, extending
+the involution by fixing scalars. The inverse image $J$ of the nilradical
+is an ideal since the nilradical is stable under $*$. Let $N$ be the
+ordinary ideal generated by the images of a basis of $J$ and their
+involutes. It is nilpotent, since a sufficiently long monomial repeats
+some generator at least as often as its nilpotence index. From $J^2=J$
+and the four terms of $p$ we get $N\subseteq N^2$, hence $N=0$ and $J=0$.
+
+Replace $B$ by the unital $K$-subalgebra generated by all $\rho(e_j)$
+and their involutes. For each $i$, the localization $B[1/\rho(e_i)]$
+is nonzero since $\rho(e_i)$ is not nilpotent. It is finitely generated
+as a $K$-algebra, so the residue field at any maximal ideal is finite
+over $K$ by Zariski's lemma. Embedding this field in $F$ gives a
+$K$-algebra map $\chi:B\to F$ with $\chi(\rho(e_i))\ne0$.
+The map
+\[
+ A_F=F\otimes_K A\longrightarrow P_F,\qquad
+ 1\otimes x\longmapsto \big(\chi(\rho(x)),\chi(\rho(x)^*)\big)
+\]
+extended $F$-linearly preserves products by the formula for $p$.
+Its kernel is spanned by basis vectors. The remaining vertices form a
+set $U$ containing $i$. Their images are independent, so $|U|\le2$.
+If $j\notin U$, then $e_j^2$ is in the kernel, so no arrow enters $U$
+from outside. The quotient is perfect, with the projected natural basis.
+
+If $j\to i$ with $j\ne i$, then $U=\{i,j\}$ and the quotient is
+isomorphic to $P_F$. There must be a reverse arrow. Otherwise perfection
+forces both diagonal coefficients to be nonzero and the quotient has
+trivial automorphism group. To see this, every automorphism permutes
+the basis lines \cite[Lemma~4.3 and Corollary~4.7, p.~8]{el}.
+Indeed, images of distinct basis elements have disjoint supports by
+independence of the squares. A single directed edge between
+the vertices forbids interchange, and comparison of the two nonzero
+diagonal coefficients forces both scale factors to equal one. This
+contradicts the swap on $P_F$.
+
+Hence every edge between distinct vertices is reciprocal. No edge can
+then leave $U$ either, so the whole component of $i$ lies in $U$.
+If this component is a pair, its span maps isomorphically onto $P_F$.
+On a singleton $e_i^2=c e_i$ with $c\ne0$, so $c^{-1}e_i$ maps to a
+nonzero idempotent.
+
+Conversely, use the given isomorphisms on pairs and send the normalized
+idempotent of each singleton to the indicated nonzero idempotent.
+The finitely many coordinates of the basis images in $F$ generate a
+finite extension $L/K$ because they are algebraic. Use one copy of
+$L^2$ with its swap per component and restrict scalars to $K$
+\cite[p.~12]{cc}. Each component map remains injective. Their product
+is faithful for the same $p$ since different factors multiply to zero.
+\end{proof}
+
+\section{The two implications}
+
+\begin{corollary}\label{family}
+Over every field and in every finite dimension at least three, there is
+a connected perfect evolution algebra with a nonidentity automorphism
+and no faithful representation for any four-term product.
+\end{corollary}
+\begin{proof}
+For $m\ge2$, take the natural basis $e_1,\ldots,e_m,y$ with
+\[
+ e_i^2=e_i,\qquad y^2=y+x,\qquad x=e_1+\cdots+e_m .
+\]
+For $m=2$ this is the matrix in \cite[Theorem~6.6(3)(b), p.~24]{chains}
+with $v=(1,1)^t$ and $\omega_{33}=1$. The squares form a basis and all permutations of the $e_i$ fixing $y$
+are automorphisms. The graph is connected, so Theorem~\ref{criterion}
+excludes faithfulness for every $p$. More directly, $x^2=x$ and $xy=0$,
+so $x,y$ span the algebra $A_{3,1}$ of \cite[\S3.3]{cc}. Restriction
+of a faithful representation would contradict \cite[Theorem~3.10]{cc}.
+This is the restriction argument of \cite[p.~32]{cc}.
+\end{proof}
+
+Write $\overline K$ for an algebraic closure of $K$. A geometric point
+of $\mathbf{Aut}(A)$ means an $\overline K$-point.
+
+\begin{corollary}\label{geometric}
+Let $A$ be a finite-dimensional perfect evolution algebra of dimension
+at least two over a field $K$. If $A$ has a faithful representation for
+some four-term product, then its automorphism group scheme has at
+least two geometric points, that is, the algebra obtained by extending
+scalars to an algebraic closure of $K$ has a nonidentity automorphism.
+\end{corollary}
+\begin{proof}
+By Theorem~\ref{criterion}, over $\overline K$ we can transport the
+swap to any two-vertex component and act identically elsewhere. If all
+components are singletons, normalize their basis elements to idempotents
+and interchange two of them. Either construction gives an automorphism
+distinct from the identity.
+\end{proof}
+In dimension one the algebra $K$ is itself faithful for
+$p(u,v)=uv$ and has trivial automorphism group.
+
+\begin{example}\label{rational}
+The ground-field distinction in \cite[\S\S5.1, 6.1]{old} persists in dimension three.
+Take a natural basis $e,f,g$ over $\mathbb Q$ with
+$e^2=f$, $f^2=2e$, $g^2=g$. Again the squares form a basis. The
+basis-line argument fixes the isolated line, hence fixes $g$.
+A diagonal automorphism on the pair sends $e$ to $te$ and $f$ to
+$t^2 f$, with $t^3=1$, so it is trivial. Interchanging the lines
+would give $e\mapsto tf$, $f\mapsto 2t^2e$, so $4t^4 f=2tf$. This requires $2t^3=1$,
+impossible over $\mathbb Q$ by the exponent of $2$.
+Using the scalar extension for $A_{2,\alpha}$ in \cite[\S3.2]{cc},
+take $p(u,v)=u^*v^*$ and $a=\sqrt[3]{2}$. The assignments
+\[
+ e\longmapsto(a,0),\qquad f\longmapsto(0,a^2)
+\]
+identify the pair over $L=\mathbb Q(a)$ with $P_L$, since $a^4=2a$.
+Send $g$ to the idempotent $(1,1)$ in a separate factor. Restricting scalars gives a faithful representation over $\mathbb Q$. The pair alone is $A_{2,2}$
+in \cite[pp.~15--16, 24]{old}. For this pair the automorphism that
+swaps the coordinates over $L$ does not descend to $\mathbb Q$.
+Thus the equivalence with triviality of the ground-field group in
+\cite[p.~11]{kmv} and \cite[Theorems~3.17 and~3.20, pp.~27, 29]{cc}
+fails for this pair. Table~2 of \cite{cc} allows scalar extension.
+\end{example}
+
+\paragraph{Formal scope.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/2515b7b3f46e7b116c7f02d7a67d2791931e3930/D5/S3/QuadraticForms/EvolutionAlgebras/RepresentationAutomorphismRefutation.lean}{\texttt{RepresentationAutomorphismRefutation.result}}
+refutes the equivalence for finite-dimensional perfect evolution algebras
+using the case $m=2$ over $\mathbb F_2$ of Corollary~\ref{family},
+including nonunital targets. Theorem~\ref{criterion}, the general family,
+Corollary~\ref{geometric} and Example~\ref{rational} have written proofs.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{old} M. I. Cardoso Gonçalves, D. Gonçalves, D. Martín Barquero,
+C. Martín González and M. Siles Molina,
+\emph{Squares and associative representations of two dimensional evolution algebras},
+\href{https://arxiv.org/pdf/1807.02362v1}{arXiv:1807.02362v1} (2018).
+Journal version, \emph{Squares and associative representations of
+two-dimensional evolution algebras}, J. Algebra Appl. \textbf{20}(6)
+(2021), \href{https://doi.org/10.1142/S0219498821500900}{2150090}.
+\bibitem{basic} N. Boudi, Y. Cabrera Casado and M. Siles Molina,
+\emph{Natural families in evolution algebras},
+\href{https://arxiv.org/pdf/2006.14460v1}{arXiv:2006.14460v1} (2020).
+\bibitem{chains} Y. Cabrera Casado, M. I. Cardoso Gonçalves, D. Gonçalves,
+D. Martín Barquero and C. Martín González, \emph{Chains in evolution algebras},
+\href{https://arxiv.org/pdf/2008.11158v1}{arXiv:2008.11158v1} (2020).
+\bibitem{kmv} I. Kaygorodov, C. Martín González and A. Viruel,
+\emph{Evolution algebras: a survey of results and a list of open problems},
+\href{https://arxiv.org/pdf/2610.22248v1}{arXiv:2610.22248v1} (2026).
+\bibitem{cc} Y. Cabrera Casado, M. I. Cardoso Gonçalves, D. Gonçalves,
+D. Martín Barquero, C. Martín González and I. Ruiz Campos,
+\emph{Hopf Algebras and Associative Representations of Two-Dimensional
+Evolution Algebras}, Bull. Braz. Math. Soc. (N.S.) \textbf{56} (2025),
+\href{https://doi.org/10.1007/s00574-024-00433-4}{article 8}.
+Numbering follows the
+\href{https://riuma.uma.es/bitstreams/8b639274-5795-413b-ad3e-017f50d431fb/download}{Málaga manuscript}.
+\bibitem{el} A. Elduque and A. Labra, \emph{Evolution algebras and graphs},
+\href{https://arxiv.org/pdf/1312.4685v1}{arXiv:1312.4685v1} (2013).
+J. Algebra Appl. \textbf{14}(7) (2015),
+\href{https://doi.org/10.1142/S0219498815501030}{1550103}.
+\bibitem{ks} A. I. Kornev and I. P. Shestakov,
+\emph{On associative representations of non-associative algebras},
+J. Algebra Appl. \textbf{17}(3) (2018),
+\href{https://doi.org/10.1142/S0219498818500512}{1850051}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
