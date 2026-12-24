@@ -5,13 +5,15 @@
 Extending the two-dimensional results of Cardoso Gonçalves et al. (2018, [1, §§5.1, 6.1]), we answer the second sentence of Kaygorodov, Martín González and Viruel's Question 38 (arXiv:2610.22248v1, §2.2.5, p. 25) negatively by pairing a character with its involute. For a fixed four-term product we characterize faithful representations of finite-dimensional perfect evolution algebras by testing components of size at most two over an algebraic closure. Whenever such a representation exists, a finite-dimensional target suffices. Over every field and in every finite dimension at least three, a connected example has nontrivial automorphisms and no faithful representation. Conversely, over the rationals a faithful representation can coexist with a trivial automorphism group.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25607978](https://doi.org/10.5281/zenodo.25607978)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25607977](https://doi.org/10.5281/zenodo.25607977)
 - License: CC-BY-4.0
 - Version: 4
 - Mathesis record: [kmv-q38-representation-automorphism](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-q38-representation-automorphism?version=4)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38. Mathesis, version 4. https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-q38-representation-automorphism?version=4
+Haobo Ma, Wenlin Zhang (2026). Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38. Mathesis, version 4. https://doi.org/10.5281/zenodo.25607978
 
 ## Statement progress
 
